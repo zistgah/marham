@@ -1,0 +1,14 @@
+{
+  "author_verified": true,
+  "doi": null,
+  "metadata": {
+    "title": "مرهم بر زیستگاه (marham): a charter for indexing health knowledge that belongs to other people",
+    "upload_type": "publication", "publication_type": "workingpaper",
+    "version": "0.1.0", "language": "eng", "license": "cc-by-4.0",
+    "creators": [{"name": "Choudhary, Abhishek", "affiliation": "AyeAI",
+                  "orcid": "0009-0002-0684-8320"}],
+    "keywords": ["health informatics","provenance","OpenTimestamps","attribution",
+                 "third-party corpora","research ethics","knowledge economy"],
+    "description": "Charter for the health-informatics layer of the Zistgah habitat. It states six standing rules for working with health knowledge that belongs to other people: index rather than copy; remove identifiers while still intact; one timestamp proof per item rather than per corpus; capture authorship or record it as absent; never mint on anyone's behalf; and never read or write above the invocation directory. It distinguishes three corpora by ownership and argues that a tool built to be safe on material that is not ours is automatically safe on material that is. The repository name is recorded as an assumption. Copyright (c) 1993-2026 Abhishek Choudhary. All rights reserved."
+  }
+}
