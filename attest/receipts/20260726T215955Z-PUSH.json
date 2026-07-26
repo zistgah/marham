@@ -1,0 +1,18 @@
+{
+    "_type": "https://in-toto.io/Statement/v1",
+    "predicateType": "https://project-ilm.org/attestations/candor/v1",
+    "subject": [
+        {
+            "name": "zistgah/marham",
+            "digest": {
+                "gitCommit": "234004b0781c45ae4a3177be5f8c34811ce52da5"
+            }
+        }
+    ],
+    "predicate": {
+        "action": "PUSH",
+        "reason": "seed",
+        "utc": "20260726T215955Z",
+        "host": "ilm01-lin"
+    }
+}
